@@ -95,7 +95,59 @@ The project demonstrates the following OOP concepts:
 - **Method Overriding** - Allows child classes to provide their own implementations of inherited methods.
 - **Constructors** - Initialize objects with their required product information.
 
-## 9. Instructions for Running the Program
+## 9. UML Class Diagram
+
+The UML Class Diagram illustrates the structure and relationships between the classes used in Glam Vault. It shows the parent `Product` class and its child classes, as well as the `Vanity` class responsible for managing the makeup collection.
+
+![Glam Vault UML Class Diagram](docs/UML-Diagram.png)
+
+## 10. Project Structure
+
+The project is organized into Java source files, a CSV data file, and a folder containing screenshots and documentation images.
+
+```text
+OOP101-GlamVaultMakeupKitVanityManager/
+│
+├── src/
+│   ├── Main.java
+│   ├── Vanity.java
+│   ├── Product.java
+│   ├── Lipstick.java
+│   ├── Foundation.java
+│   ├── Powder.java
+│   ├── Blush.java
+│   └── Eyeshadow.java
+│
+├── screenshots/
+│   ├── main-menu.png
+│   ├── add.png
+│   ├── view.png
+│   ├── expiry-warning.png
+│   ├── spending-summary.png
+│   └── uml-diagram.png
+│
+├── products.csv
+└── README.md
+```
+
+### File Descriptions
+
+| File or Folder | Description |
+|---|---|
+| `src/` | Contains all Java source files. |
+| `Main.java` | Handles the main program flow and user interaction. |
+| `Vanity.java` | Manages the makeup collection and CSV file operations. |
+| `Product.java` | Abstract parent class containing common product attributes and methods. |
+| `Lipstick.java` | Represents lipstick products. |
+| `Foundation.java` | Represents foundation products. |
+| `Powder.java` | Represents powder products. |
+| `Blush.java` | Represents blush products. |
+| `Eyeshadow.java` | Represents eyeshadow products. |
+| `screenshots/` | Contains program screenshots and the UML class diagram. |
+| `products.csv` | Stores saved makeup product information. |
+| `README.md` | Contains the project's documentation. |
+
+## 11. Instructions for Running the Program
 
 ### Prerequisites
 
@@ -127,9 +179,7 @@ The project demonstrates the following OOP concepts:
 
 6. Follow the instructions displayed in the console menu.
 
-## 10. Sample Screenshots
-
-The following sections are reserved for screenshots of the program.
+## 12. Sample Screenshots
 
 ### Main Menu
 
@@ -151,7 +201,7 @@ The following sections are reserved for screenshots of the program.
 
 ![Spending Summary](screenshots/spending-summary.png)
 
-## 11. Known Limitations
+## 13. Known Limitations
 
 - The application currently uses a console-based interface.
 - Product information is stored locally using a CSV file.
@@ -159,7 +209,7 @@ The following sections are reserved for screenshots of the program.
 - The application is designed for a single user's makeup collection.
 - The system does not currently support product images or barcode scanning.
 
-## 12. Future Improvements
+## 14. Future Improvements
 
 Possible improvements for future versions include:
 
@@ -171,7 +221,7 @@ Possible improvements for future versions include:
 - Using a database for more advanced data storage.
 - Supporting multiple user accounts.
 
-## 13. Project Contributors
+## 15. Project Contributors
 
 **Alisa Gabriel P. Barlis**
 
